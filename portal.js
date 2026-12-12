@@ -1,5 +1,6 @@
 // 블로그 홈에 게임 목록(히어로·장르 칩·카드)을 그린다. 홈(#tt-body-index)에서만 동작.
 (function(){
+  var l=document.createElement('link');l.rel='stylesheet';l.href='https://vlohengrin.github.io/webgames/portal.css?v='+Math.floor(Date.now()/600000);document.head.appendChild(l);
   var box=document.getElementById('gp-home');
   if(!box||document.body.id!=='tt-body-index')return;
   fetch('https://vlohengrin.github.io/webgames/games.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(gs){
