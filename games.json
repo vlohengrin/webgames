@@ -97,5 +97,16 @@
   "post": "https://pooboo.tistory.com/648",
   "play": "https://vlohengrin.github.io/webgames/beat-lanes/",
   "added": "2026-12-12 10:05"
+ },
+ {
+  "slug": "bee-shield",
+  "title": "비 실드: 그리기 퍼즐",
+  "genre": "퍼즐",
+  "desc": "한 줄을 그려 벌떼를 막아요",
+  "cover": "https://vlohengrin.github.io/webgames/bee-shield/cover.png",
+  "icon": "https://vlohengrin.github.io/webgames/bee-shield/icon.png",
+  "post": "https://pooboo.tistory.com/649",
+  "play": "https://vlohengrin.github.io/webgames/bee-shield/",
+  "added": "2026-12-12 10:06"
  }
 ]
