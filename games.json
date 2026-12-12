@@ -108,5 +108,16 @@
   "post": "https://pooboo.tistory.com/649",
   "play": "https://vlohengrin.github.io/webgames/bee-shield/",
   "added": "2026-12-12 10:06"
+ },
+ {
+  "slug": "bloom-lines",
+  "title": "블룸 라인스: 퍼즐 게임",
+  "genre": "퍼즐",
+  "desc": "같은 색 꽃 다섯 송이를 잇는 정원 퍼즐",
+  "cover": "https://vlohengrin.github.io/webgames/bloom-lines/cover.png",
+  "icon": "https://vlohengrin.github.io/webgames/bloom-lines/icon.png",
+  "post": "https://pooboo.tistory.com/650",
+  "play": "https://vlohengrin.github.io/webgames/bloom-lines/",
+  "added": "2026-12-12 10:06"
  }
 ]
