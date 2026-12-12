@@ -1,5 +1,5 @@
 /* 블로그 홈 게임 메인(어두운 게임 포털 배치). 홈에서만 portal.js가 그린다. */
-#gp-home{position:relative;z-index:5;width:100vw;margin:0 0 32px calc(50% - 50vw);background:#0f1117;color:#eef0f6;font-family:system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;box-sizing:border-box}
+#gp-home{position:relative;z-index:50;isolation:isolate;width:100vw;margin:0 0 32px calc(50% - 50vw);background:#0f1117;color:#eef0f6;font-family:system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;box-sizing:border-box}
 #gp-home *{box-sizing:border-box}
 #gp-home a,#gp-home a *{text-decoration:none!important;color:inherit!important}
 .gp-wrap{display:grid;grid-template-columns:210px 1fr;max-width:1440px;margin:0 auto;min-height:520px}
@@ -13,11 +13,11 @@
 .gp-top{display:flex;gap:12px;align-items:center;margin-bottom:18px}
 .gp-search{flex:1;max-width:520px;background:#1b1e2b;border:1px solid #262a3b;border-radius:999px;color:#fff;padding:11px 18px;font-size:15px;outline:none}
 .gp-search::placeholder{color:#8a8fa3}
-.gp-feat{display:grid;grid-template-columns:2fr 1fr 1fr;gap:14px;margin-bottom:26px}
+.gp-feat{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);max-width:1100px;gap:14px;margin-bottom:26px}
 .gp-feat .gp-card:first-child{grid-row:span 2}
 .gp-sec{margin-bottom:26px}
 .gp-sec h3{font-size:19px;font-weight:800;margin:0 0 12px;color:#fff}
-.gp-row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,1fr);gap:14px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
+.gp-row{display:grid;grid-auto-flow:column;grid-auto-columns:260px;justify-content:start;gap:14px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
 .gp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
 .gp-card{position:relative;display:block;border-radius:12px;overflow:hidden;background:#1b1e2b;aspect-ratio:16/10;transition:transform .15s,box-shadow .15s}
 .gp-card:hover{transform:scale(1.03);box-shadow:0 0 0 2px #ff8a3d}
