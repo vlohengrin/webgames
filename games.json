@@ -42,5 +42,16 @@
   "post": "https://pooboo.tistory.com/643",
   "play": "https://vlohengrin.github.io/webgames/arrow-tower/",
   "added": "2026-12-12 10:03"
+ },
+ {
+  "slug": "balloon-guard",
+  "title": "풍선 지키기: 피하기 게임",
+  "genre": "아케이드",
+  "desc": "방패로 장애물을 밀어내는 회피 액션",
+  "cover": "https://vlohengrin.github.io/webgames/balloon-guard/cover.png",
+  "icon": "https://vlohengrin.github.io/webgames/balloon-guard/icon.png",
+  "post": "https://pooboo.tistory.com/644",
+  "play": "https://vlohengrin.github.io/webgames/balloon-guard/",
+  "added": "2026-12-12 10:04"
  }
 ]
