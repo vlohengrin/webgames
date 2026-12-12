@@ -9,5 +9,16 @@
   "post": "https://pooboo.tistory.com/640",
   "play": "https://vlohengrin.github.io/webgames/table-cat/",
   "added": "2026-12-12"
+ },
+ {
+  "slug": "anvil-craft",
+  "title": "모루 제작소: 타이밍 게임",
+  "genre": "캐주얼",
+  "desc": "달구고 두드려 무기를 만드는 타이밍 게임",
+  "cover": "https://vlohengrin.github.io/webgames/anvil-craft/cover.png",
+  "icon": "https://vlohengrin.github.io/webgames/anvil-craft/icon.png",
+  "post": "https://pooboo.tistory.com/641",
+  "play": "https://vlohengrin.github.io/webgames/anvil-craft/",
+  "added": "2026-12-12 09:59"
  }
 ]
