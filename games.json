@@ -119,5 +119,148 @@
   "post": "https://pooboo.tistory.com/650",
   "play": "https://vlohengrin.github.io/webgames/bloom-lines/",
   "added": "2026-12-12 10:06"
+ },
+ {
+  "slug": "bounce-basket",
+  "title": "통통 바구니: 아케이드 게임",
+  "genre": "아케이드",
+  "desc": "튀는 공은 받고 폭탄은 피하세요",
+  "cover": "https://vlohengrin.github.io/webgames/bounce-basket/cover.png",
+  "icon": "https://vlohengrin.github.io/webgames/bounce-basket/icon.png",
+  "post": "https://pooboo.tistory.com/652",
+  "play": "https://vlohengrin.github.io/webgames/bounce-basket/",
+  "added": "2026-12-12 10:23"
+ },
+ {
+  "slug": "bounce-volley",
+  "title": "바운스 발리: 조준 퍼즐",
+  "genre": "퍼즐",
+  "desc": "조준해서 공을 쏘고 숫자 블록을 깨요",
+  "cover": "https://vlohengrin.github.io/webgames/bounce-volley/cover.png",
+  "icon": "https://vlohengrin.github.io/webgames/bounce-volley/icon.png",
+  "post": "https://pooboo.tistory.com/653",
+  "play": "https://vlohengrin.github.io/webgames/bounce-volley/",
+  "added": "2026-12-12 10:23"
+ },
+ {
+  "slug": "brick-breakthrough",
+  "title": "Brick Breakthrough: 아케이드 게임",
+  "genre": "아케이드",
+  "desc": "탭으로 벽을 부수고 멀리 달려요",
+  "cover": "https://vlohengrin.github.io/webgames/brick-breakthrough/cover.png",
+  "icon": "https://vlohengrin.github.io/webgames/brick-breakthrough/icon.png",
+  "post": "https://pooboo.tistory.com/654",
+  "play": "https://vlohengrin.github.io/webgames/brick-breakthrough/",
+  "added": "2026-12-12 10:23"
+ },
+ {
+  "slug": "flip-board",
+  "title": "플립 보드: 보드게임",
+  "genre": "보드",
+  "desc": "8x8 판에서 돌을 뒤집어 AI와 대결",
+  "cover": "https://vlohengrin.github.io/webgames2/flip-board/cover.png",
+  "icon": "https://vlohengrin.github.io/webgames2/flip-board/icon.png",
+  "post": "https://pooboo.tistory.com/655",
+  "play": "https://vlohengrin.github.io/webgames2/flip-board/",
+  "added": "2026-12-12 10:23"
+ },
+ {
+  "slug": "bubble-burst",
+  "title": "버블 버스트: 버블 슈터",
+  "genre": "퍼즐",
+  "desc": "같은 색 3개를 맞춰 터뜨려요",
+  "cover": "https://vlohengrin.github.io/webgames/bubble-burst/cover.png",
+  "icon": "https://vlohengrin.github.io/webgames/bubble-burst/icon.png",
+  "post": "https://pooboo.tistory.com/656",
+  "play": "https://vlohengrin.github.io/webgames/bubble-burst/",
+  "added": "2026-12-12 10:23"
+ },
+ {
+  "slug": "bumper-loop",
+  "title": "범퍼 루프: 핀볼",
+  "genre": "아케이드",
+  "desc": "엄지 하나로 즐기는 30개 핀볼 테이블",
+  "cover": "https://vlohengrin.github.io/webgames/bumper-loop/cover.png",
+  "icon": "https://vlohengrin.github.io/webgames/bumper-loop/icon.png",
+  "post": "https://pooboo.tistory.com/657",
+  "play": "https://vlohengrin.github.io/webgames/bumper-loop/",
+  "added": "2026-12-12 10:23"
+ },
+ {
+  "slug": "ceiling-run",
+  "title": "실링 런: 러닝 게임",
+  "genre": "아케이드",
+  "desc": "탭으로 중력을 뒤집는 한 손 러너",
+  "cover": "https://vlohengrin.github.io/webgames/ceiling-run/cover.png",
+  "icon": "https://vlohengrin.github.io/webgames/ceiling-run/icon.png",
+  "post": "https://pooboo.tistory.com/658",
+  "play": "https://vlohengrin.github.io/webgames/ceiling-run/",
+  "added": "2026-12-12 10:23"
+ },
+ {
+  "slug": "five-line",
+  "title": "오목 라인: 보드게임",
+  "genre": "보드",
+  "desc": "15x15 판에서 AI와 겨루는 오목",
+  "cover": "https://vlohengrin.github.io/webgames2/five-line/cover.png",
+  "icon": "https://vlohengrin.github.io/webgames2/five-line/icon.png",
+  "post": "https://pooboo.tistory.com/659",
+  "play": "https://vlohengrin.github.io/webgames2/five-line/",
+  "added": "2026-12-12 10:23"
+ },
+ {
+  "slug": "flip-blade",
+  "title": "플립 블레이드: 아케이드 게임",
+  "genre": "아케이드",
+  "desc": "칼을 튕겨 과일을 썰고 착지해요",
+  "cover": "https://vlohengrin.github.io/webgames2/flip-blade/cover.png",
+  "icon": "https://vlohengrin.github.io/webgames2/flip-blade/icon.png",
+  "post": "https://pooboo.tistory.com/661",
+  "play": "https://vlohengrin.github.io/webgames2/flip-blade/",
+  "added": "2026-12-12 10:23"
+ },
+ {
+  "slug": "frost-maze",
+  "title": "얼음 미로: 미로 게임",
+  "genre": "액션",
+  "desc": "얼음 벽으로 적을 막고 수정을 모아요",
+  "cover": "https://vlohengrin.github.io/webgames2/frost-maze/cover.png",
+  "icon": "https://vlohengrin.github.io/webgames2/frost-maze/icon.png",
+  "post": "https://pooboo.tistory.com/662",
+  "play": "https://vlohengrin.github.io/webgames2/frost-maze/",
+  "added": "2026-12-12 10:23"
+ },
+ {
+  "slug": "fluffy-coop",
+  "title": "폭신 닭장: 방치형 게임",
+  "genre": "방치형",
+  "desc": "막힌 쪽을 키우는 폭신한 닭장 방치형",
+  "cover": "https://vlohengrin.github.io/webgames2/fluffy-coop/cover.png",
+  "icon": "https://vlohengrin.github.io/webgames2/fluffy-coop/icon.png",
+  "post": "https://pooboo.tistory.com/663",
+  "play": "https://vlohengrin.github.io/webgames2/fluffy-coop/",
+  "added": "2026-12-12 10:23"
+ },
+ {
+  "slug": "fold-art",
+  "title": "폴드 아트: 퍼즐 게임",
+  "genre": "퍼즐",
+  "desc": "색 띠를 순서대로 펼쳐 그림 완성",
+  "cover": "https://vlohengrin.github.io/webgames2/fold-art/cover.png",
+  "icon": "https://vlohengrin.github.io/webgames2/fold-art/icon.png",
+  "post": "https://pooboo.tistory.com/665",
+  "play": "https://vlohengrin.github.io/webgames2/fold-art/",
+  "added": "2026-12-12 10:23"
+ },
+ {
+  "slug": "food-chain-cell",
+  "title": "먹이사슬 셀: 아케이드 게임",
+  "genre": "아케이드",
+  "desc": "작은 세포를 키워 정점까지",
+  "cover": "https://vlohengrin.github.io/webgames2/food-chain-cell/cover.png",
+  "icon": "https://vlohengrin.github.io/webgames2/food-chain-cell/icon.png",
+  "post": "https://pooboo.tistory.com/666",
+  "play": "https://vlohengrin.github.io/webgames2/food-chain-cell/",
+  "added": "2026-12-12 10:23"
  }
 ]
