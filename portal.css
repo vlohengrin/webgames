@@ -36,3 +36,7 @@
  .gp-feat .gp-card:first-child{grid-row:auto}
  .gp-row{grid-auto-columns:72%}
 }
+
+/* 홈 상단 빈 메뉴 줄 숨김·제목 여백 축소 */
+#tt-body-index #gnb{display:none!important}
+#tt-body-index #header h1{padding-top:12px!important;padding-bottom:12px!important}
