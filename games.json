@@ -86,5 +86,16 @@
   "post": "https://pooboo.tistory.com/647",
   "play": "https://vlohengrin.github.io/webgames/beam-switch/",
   "added": "2026-12-12 10:05"
+ },
+ {
+  "slug": "beat-lanes",
+  "title": "비트 레인: 리듬 게임",
+  "genre": "아케이드",
+  "desc": "박자에 맞춰 떨어지는 노트를 치는 리듬 게임",
+  "cover": "https://vlohengrin.github.io/webgames/beat-lanes/cover.png",
+  "icon": "https://vlohengrin.github.io/webgames/beat-lanes/icon.png",
+  "post": "https://pooboo.tistory.com/648",
+  "play": "https://vlohengrin.github.io/webgames/beat-lanes/",
+  "added": "2026-12-12 10:05"
  }
 ]
