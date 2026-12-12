@@ -31,5 +31,16 @@
   "post": "https://pooboo.tistory.com/642",
   "play": "https://vlohengrin.github.io/webgames/arc-pop/",
   "added": "2026-12-12 10:00"
+ },
+ {
+  "slug": "arrow-tower",
+  "title": "과녁 탑: 디펜스 게임",
+  "genre": "액션",
+  "desc": "활을 당겨 몰려오는 적을 막아요",
+  "cover": "https://vlohengrin.github.io/webgames/arrow-tower/cover.png",
+  "icon": "https://vlohengrin.github.io/webgames/arrow-tower/icon.png",
+  "post": "https://pooboo.tistory.com/643",
+  "play": "https://vlohengrin.github.io/webgames/arrow-tower/",
+  "added": "2026-12-12 10:03"
  }
 ]
