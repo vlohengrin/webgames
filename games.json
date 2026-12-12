@@ -53,5 +53,16 @@
   "post": "https://pooboo.tistory.com/644",
   "play": "https://vlohengrin.github.io/webgames/balloon-guard/",
   "added": "2026-12-12 10:04"
+ },
+ {
+  "slug": "bank-shot",
+  "title": "반사 한 발: 조준 퍼즐",
+  "genre": "퍼즐",
+  "desc": "벽에 튕겨 풍선을 터뜨리는 조준 퍼즐",
+  "cover": "https://vlohengrin.github.io/webgames/bank-shot/cover.png",
+  "icon": "https://vlohengrin.github.io/webgames/bank-shot/icon.png",
+  "post": "https://pooboo.tistory.com/645",
+  "play": "https://vlohengrin.github.io/webgames/bank-shot/",
+  "added": "2026-12-12 10:04"
  }
 ]
