@@ -6,7 +6,7 @@
   var l=document.createElement('link');l.rel='stylesheet';l.href=B+'portal.css?v='+V;document.head.appendChild(l);
   var ICON={'홈':'🏠','새 게임':'✨','퍼즐':'🧩','아케이드':'🕹️','캐주얼':'🎈','방치형':'⏳','보드':'♟️','스포츠':'⚽','액션':'⚔️','전략':'🏰'};
   var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
-  fetch(B+'games.json?v='+V).then(function(r){return r.json()}).then(function(gs){
+  fetch('https://raw.githubusercontent.com/vlohengrin/webgames/main/games.json?v='+Date.now()).then(function(r){return r.json()}).then(function(gs){
     if(!gs.length)return;
     gs.sort(function(a,b){return (b.added||'').localeCompare(a.added||'')});
     var genres=gs.map(function(g){return g.genre}).filter(function(v,i,a){return a.indexOf(v)===i});
