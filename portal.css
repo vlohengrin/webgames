@@ -1,30 +1,38 @@
-#gp-home{max-width:100%;margin:24px 0 28px;padding:0;box-sizing:border-box;font-family:system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:#1b1f2a}
-#gp-home h2{font-size:22px;margin:0 0 12px;font-weight:800}
-.gp-hero{display:grid;grid-template-columns:1.4fr 1fr;gap:0;background:#fff7ea;border:1px solid #f0e2c8;border-radius:18px;overflow:hidden;text-decoration:none;margin-bottom:20px}
-.gp-hero img{width:100%;height:280px;object-fit:cover;display:block}
-.gp-hero .gp-hb{padding:28px 24px;display:flex;flex-direction:column;justify-content:center;gap:10px}
-.gp-hero .gp-tag{font-size:12px;opacity:.85;letter-spacing:.04em}
-.gp-hero .gp-t{font-size:28px;font-weight:800}
-.gp-hero .gp-btn{align-self:flex-start;background:#f08a24;font-weight:800;border-radius:999px;padding:10px 26px}
-.gp-chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
-.gp-chips button{border:1px solid #d5d9e4;background:#fff;border-radius:999px;padding:7px 14px;font-size:14px;cursor:pointer}
-.gp-chips button.on{background:#1b1f2a;color:#fff;border-color:#1b1f2a}
-.gp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
-.gp-card{display:block;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.08);text-decoration:none;color:inherit;transition:transform .15s}
-.gp-card:hover{transform:translateY(-3px)}
-.gp-card img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
-.gp-card .gp-n{padding:8px 10px 2px;font-weight:700;font-size:15px}
-.gp-card .gp-g{padding:0 10px 10px;font-size:12px;color:#6b7280}
-@media (max-width:640px){.gp-hero{grid-template-columns:1fr}.gp-hero img{height:190px}.gp-grid{grid-template-columns:repeat(2,1fr)}}
-
-#gp-home .gp-card .gp-n{color:#1b1f2a!important}
-#gp-home .gp-card .gp-g{color:#6b7280!important}
-#gp-home img{max-width:100%}
-
-#gp-home{position:relative;z-index:2;background:#fff}
-#gp-home a,#gp-home a *{text-decoration:none!important}
-#gp-home .gp-hero .gp-t{color:#2b2118!important}
-#gp-home .gp-hero .gp-tag{color:#b5651d!important;font-weight:700}
-#gp-home .gp-hero .gp-d{color:#5b4a3a!important}
-#gp-home .gp-hero .gp-btn{color:#fff!important}
-#gp-home .gp-hero:hover .gp-btn{background:#d9731a}
+/* 블로그 홈 게임 메인(어두운 게임 포털 배치). 홈에서만 portal.js가 그린다. */
+#gp-home{position:relative;z-index:5;width:100vw;margin:0 0 32px calc(50% - 50vw);background:#0f1117;color:#eef0f6;font-family:system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;box-sizing:border-box}
+#gp-home *{box-sizing:border-box}
+#gp-home a,#gp-home a *{text-decoration:none!important;color:inherit!important}
+.gp-wrap{display:grid;grid-template-columns:210px 1fr;max-width:1440px;margin:0 auto;min-height:520px}
+.gp-side{padding:18px 10px;border-right:1px solid #1f2230;position:sticky;top:0;align-self:start}
+.gp-side button{display:flex;align-items:center;gap:12px;width:100%;background:none;border:0;color:#c9cdda;font-size:15px;padding:10px 14px;border-radius:10px;cursor:pointer;text-align:left}
+.gp-side button:hover{background:#1b1e2b;color:#fff}
+.gp-side button.on{background:#232738;color:#fff;font-weight:700}
+.gp-side .gp-ic{width:22px;text-align:center;font-size:17px}
+.gp-side hr{border:0;border-top:1px solid #1f2230;margin:10px 6px}
+.gp-main{padding:18px 22px 28px;min-width:0}
+.gp-top{display:flex;gap:12px;align-items:center;margin-bottom:18px}
+.gp-search{flex:1;max-width:520px;background:#1b1e2b;border:1px solid #262a3b;border-radius:999px;color:#fff;padding:11px 18px;font-size:15px;outline:none}
+.gp-search::placeholder{color:#8a8fa3}
+.gp-feat{display:grid;grid-template-columns:2fr 1fr 1fr;gap:14px;margin-bottom:26px}
+.gp-feat .gp-card:first-child{grid-row:span 2}
+.gp-sec{margin-bottom:26px}
+.gp-sec h3{font-size:19px;font-weight:800;margin:0 0 12px;color:#fff}
+.gp-row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,1fr);gap:14px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
+.gp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.gp-card{position:relative;display:block;border-radius:12px;overflow:hidden;background:#1b1e2b;aspect-ratio:16/10;transition:transform .15s,box-shadow .15s}
+.gp-card:hover{transform:scale(1.03);box-shadow:0 0 0 2px #ff8a3d}
+.gp-card img{width:100%;height:100%;object-fit:cover;display:block}
+.gp-card .gp-cap{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 10px;background:linear-gradient(transparent,rgba(0,0,0,.78));font-weight:700;font-size:15px;color:#fff}
+.gp-card .gp-cap small{display:block;font-weight:500;font-size:12px;color:#c9cdda;margin-top:2px}
+.gp-card .gp-new{position:absolute;left:10px;top:10px;background:#ff8a3d;color:#1a1208;font-size:11px;font-weight:800;border-radius:6px;padding:3px 7px}
+.gp-empty{color:#8a8fa3;padding:30px 0}
+@media (max-width:820px){
+ .gp-wrap{grid-template-columns:1fr}
+ .gp-side{position:static;display:flex;overflow-x:auto;gap:6px;border-right:0;border-bottom:1px solid #1f2230;padding:10px 12px}
+ .gp-side button{width:auto;white-space:nowrap;padding:8px 12px;font-size:14px}
+ .gp-side hr{display:none}
+ .gp-main{padding:14px 16px 22px}
+ .gp-feat{grid-template-columns:1fr}
+ .gp-feat .gp-card:first-child{grid-row:auto}
+ .gp-row{grid-auto-columns:72%}
+}
