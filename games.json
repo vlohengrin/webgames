@@ -75,5 +75,16 @@
   "post": "https://pooboo.tistory.com/646",
   "play": "https://vlohengrin.github.io/webgames/bat-swing/",
   "added": "2026-12-12 10:04"
+ },
+ {
+  "slug": "beam-switch",
+  "title": "빛 갈림길: 로직 퍼즐",
+  "genre": "퍼즐",
+  "desc": "갈림길을 돌려 모든 등불을 밝히는 퍼즐",
+  "cover": "https://vlohengrin.github.io/webgames/beam-switch/cover.png",
+  "icon": "https://vlohengrin.github.io/webgames/beam-switch/icon.png",
+  "post": "https://pooboo.tistory.com/647",
+  "play": "https://vlohengrin.github.io/webgames/beam-switch/",
+  "added": "2026-12-12 10:05"
  }
 ]
