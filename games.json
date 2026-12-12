@@ -20,5 +20,16 @@
   "post": "https://pooboo.tistory.com/641",
   "play": "https://vlohengrin.github.io/webgames/anvil-craft/",
   "added": "2026-12-12 09:59"
+ },
+ {
+  "slug": "arc-pop",
+  "title": "아크 팝: 조준 퍼즐",
+  "genre": "퍼즐",
+  "desc": "포물선 다트로 풍선을 모두 터뜨려요",
+  "cover": "https://vlohengrin.github.io/webgames/arc-pop/cover.png",
+  "icon": "https://vlohengrin.github.io/webgames/arc-pop/icon.png",
+  "post": "https://pooboo.tistory.com/642",
+  "play": "https://vlohengrin.github.io/webgames/arc-pop/",
+  "added": "2026-12-12 10:00"
  }
 ]
