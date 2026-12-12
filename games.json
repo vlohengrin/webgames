@@ -64,5 +64,16 @@
   "post": "https://pooboo.tistory.com/645",
   "play": "https://vlohengrin.github.io/webgames/bank-shot/",
   "added": "2026-12-12 10:04"
+ },
+ {
+  "slug": "bat-swing",
+  "title": "배트 스윙: 스포츠 게임",
+  "genre": "스포츠",
+  "desc": "링에 닿는 순간 탭해 공을 날려요",
+  "cover": "https://vlohengrin.github.io/webgames/bat-swing/cover.png",
+  "icon": "https://vlohengrin.github.io/webgames/bat-swing/icon.png",
+  "post": "https://pooboo.tistory.com/646",
+  "play": "https://vlohengrin.github.io/webgames/bat-swing/",
+  "added": "2026-12-12 10:04"
  }
 ]
