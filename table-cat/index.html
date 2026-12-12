@@ -10,11 +10,13 @@ html,body{margin:0;padding:0;height:100%;overflow:hidden;background:#0b0f1a;font
 #load{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#e8ecf5;gap:14px}
 #bar{width:60%;max-width:260px;height:8px;background:#26304a;border-radius:4px;overflow:hidden}
 #fill{height:100%;width:0;background:#7aa7ff;transition:width .2s}
+#fs{position:fixed;right:10px;top:10px;z-index:5;background:rgba(0,0,0,.45);color:#fff;border:0;border-radius:8px;padding:6px 10px;font-size:13px}
 </style>
 </head>
 <body>
 <canvas id="unity-canvas" tabindex="-1"></canvas>
 <div id="load"><div>게임 불러오는 중…</div><div id="bar"><div id="fill"></div></div></div>
+<button id="fs" onclick="(document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()).catch(function(){})">⛶ 전체 화면</button>
 <script src="Build/WebGL.loader.js"></script>
 <script>
 createUnityInstance(document.querySelector("#unity-canvas"),{
