@@ -262,5 +262,16 @@
   "post": "https://pooboo.tistory.com/666",
   "play": "https://vlohengrin.github.io/webgames2/food-chain-cell/",
   "added": "2026-12-12 10:23"
+ },
+ {
+  "slug": "bottle-flip",
+  "title": "보틀 플립: 아케이드 게임",
+  "genre": "아케이드",
+  "desc": "눌러서 던져 병을 똑바로 세우세요",
+  "cover": "https://vlohengrin.github.io/webgames/bottle-flip/cover.png",
+  "icon": "https://vlohengrin.github.io/webgames/bottle-flip/icon.png",
+  "post": "https://pooboo.tistory.com/651",
+  "play": "https://vlohengrin.github.io/webgames/bottle-flip/",
+  "added": "2026-12-12 10:23"
  }
 ]
