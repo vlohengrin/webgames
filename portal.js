@@ -16,7 +16,7 @@
     box.innerHTML='<div class="gp-wrap"><nav class="gp-side">'+side+'</nav><div class="gp-main"><div class="gp-top"><input class="gp-search" type="search" placeholder="게임 검색"></div><div class="gp-body"></div></div></div>';
     var body=box.querySelector('.gp-body');
     function home(){
-      var h='<div class="gp-feat">'+gs.slice(0,3).map(card).join('')+'</div>';
+      var h='';
       h+='<section class="gp-sec"><h3>✨ 새 게임</h3><div class="gp-row">'+gs.slice(0,12).map(card).join('')+'</div></section>';
       genres.forEach(function(gn){var list=gs.filter(function(g){return g.genre===gn});h+='<section class="gp-sec"><h3>'+(ICON[gn]||'🎮')+' '+esc(gn)+'</h3><div class="gp-row">'+list.map(card).join('')+'</div></section>'});
       body.innerHTML=h;
