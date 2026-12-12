@@ -8,7 +8,7 @@
     var link=function(g){return g.post||g.play};
     var h=gs[0], genres=['전체'].concat(gs.map(function(g){return g.genre}).filter(function(v,i,a){return a.indexOf(v)===i}));
     box.innerHTML='<h2>🎮 바로 플레이</h2>'+
-      '<a class="gp-hero" href="'+esc(link(h))+'"><img src="'+esc(h.cover)+'" alt=""><div class="gp-hb"><span class="gp-tag">새 게임 · '+esc(h.genre)+'</span><span class="gp-t">'+esc(h.title)+'</span><span>'+esc(h.desc)+'</span><span class="gp-btn">플레이</span></div></a>'+
+      '<a class="gp-hero" href="'+esc(link(h))+'"><img src="'+esc(h.cover)+'" alt=""><div class="gp-hb"><span class="gp-tag">NEW · '+esc(h.genre)+'</span><span class="gp-t">'+esc(h.title)+'</span><span class="gp-d">'+esc(h.desc)+'</span><span class="gp-btn">플레이</span></div></a>'+
       '<div class="gp-chips">'+genres.map(function(g,i){return '<button data-g="'+esc(g)+'"'+(i?'':' class="on"')+'>'+esc(g)+'</button>'}).join('')+'</div>'+
       '<div class="gp-grid">'+gs.map(function(g){return '<a class="gp-card" data-g="'+esc(g.genre)+'" href="'+esc(link(g))+'"><img src="'+esc(g.icon)+'" alt="" loading="lazy"><div class="gp-n">'+esc(g.title)+'</div><div class="gp-g">'+esc(g.genre)+'</div></a>'}).join('')+'</div>';
     box.querySelectorAll('.gp-chips button').forEach(function(b){b.onclick=function(){
