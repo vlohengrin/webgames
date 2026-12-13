@@ -1,4 +1,6 @@
 // 블로그 홈에 게임 메인(왼쪽 카테고리·검색·추천·장르별 줄)을 그린다. 홈(#tt-body-index)에서만 동작.
+// 모바일: 스킨에 viewport 메타가 없어 휴대폰에서 PC 폭으로 축소돼 보이므로 모든 페이지에서 넣는다.
+(function(){if(!document.querySelector('meta[name=viewport]')){var m=document.createElement('meta');m.name='viewport';m.content='width=device-width, initial-scale=1';document.head.appendChild(m);}})();
 (function(){
   var V=Math.floor(Date.now()/600000), B='https://vlohengrin.github.io/webgames/';
   var box=document.getElementById('gp-home');
