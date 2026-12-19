@@ -40,10 +40,12 @@
     var gs=all.filter(function(g){return g.post}).sort(function(a,b){return no(b)-no(a)});
     var genres=Object.keys(ICON).filter(function(n){return gs.some(function(g){return g.genre===n})});
     var by=function(n){return gs.filter(function(g){return g.genre===n})};
-    var side='<button class="on" data-v="home"><i>🏠</i><span>홈</span></button><button data-v="new"><i>✨</i><span>새 게임</span></button><button data-v="recent"><i>🕘</i><span>최근 플레이</span></button><button data-v="rand"><i>🎲</i><span>아무거나</span></button><hr>'+
+    var side='<button class="on" data-v="home"><i>🏠</i><span>홈</span></button><button data-v="new"><i>✨</i><span>새 게임</span></button><button data-v="hot"><i>🔥</i><span>인기 게임</span></button><button data-v="recent"><i>🕘</i><span>최근 플레이</span></button><button data-v="rand"><i>🎲</i><span>아무거나</span></button><hr>'+
       genres.map(function(n){return '<button data-v="'+n+'"><i>'+ICON[n]+'</i><span>'+n+'</span></button>'}).join('');
     box.innerHTML='<div class="gp-wrap"><nav class="gp-side">'+side+'</nav><div class="gp-main"><div class="gp-top"><input class="gp-search" type="search" placeholder="게임 '+gs.length+'개에서 찾기" aria-label="게임 검색"><button class="gp-btn" data-v="rand">🎲 아무 게임이나</button></div><div class="gp-body"></div></div></div>';
     var body=box.querySelector('.gp-body');
+    // 인기 게임: 티스토리가 사이드바에 주는 '인기글' 목록에서 게임 글만 순서대로 고른다.
+    var hot=function(){var out=[];document.querySelectorAll('#popular a[href]').forEach(function(a){var t=a.querySelector('.title'),m=t&&/\[웹게임\] (.+?) - /.exec(t.textContent),h=a.getAttribute('href');var g=gs.filter(function(x){return x.post.slice(-h.length)===h||(m&&x.name===m[1].trim())})[0];if(g&&out.indexOf(g)<0)out.push(g)});return out};
     var recent=function(){return read('gpRecent').map(function(s){return gs.filter(function(g){return g.slug===s})[0]}).filter(Boolean)};
     var sec=function(t,inner,v){return '<section class="gp-sec"><h3>'+t+(v?'<button class="gp-more" data-v="'+v+'">모두 보기 ›</button>':'')+'</h3>'+inner+'</section>'};
     var row=function(a){return '<div class="gp-row">'+a.map(function(g){return card(g)}).join('')+'</div>'};
@@ -54,9 +56,11 @@
       if(v==='home'){
         h+='<div class="gp-tiles">'+genres.slice(0,8).map(function(n){return '<button class="gp-tile" data-v="'+n+'"><b>'+ICON[n]+'</b>'+n+'<small>'+by(n).length+'개</small></button>'}).join('')+'</div>';
         var rc=recent(); if(rc.length)h+=sec('🕘 최근 플레이',row(rc));
+        var hc=hot(); if(hc.length)h+=sec('🔥 인기 게임',row(hc),'hot');
         h+=sec('✨ 새로 올라온 게임','<div class="gp-mosaic">'+gs.slice(0,14).map(function(g,i){return card(g,i===0||i===7?'gp-big':'')}).join('')+'</div>','new');
         genres.forEach(function(n){h+=sec(ICON[n]+' '+n,row(by(n)),n)});
       }else if(v==='new')h=sec('✨ 새 게임',grid(gs.slice(0,60)));
+      else if(v==='hot')h=sec('🔥 인기 게임',grid(hot()));
       else if(v==='recent')h=sec('🕘 최근 플레이',grid(recent()));
       else h=sec(ICON[v]+' '+v,grid(by(v)));
       body.innerHTML=h;
