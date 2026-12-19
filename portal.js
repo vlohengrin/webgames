@@ -2,6 +2,8 @@
 // 배치 흐름은 널리 쓰이는 웹게임 포털 방식(왼쪽 장르 메뉴 + 큰 카드 섞인 격자, 게임을 맨 위에 크게).
 (function(){
   if(!document.querySelector('meta[name=viewport]')){var m=document.createElement('meta');m.name='viewport';m.content='width=device-width, initial-scale=1';document.head.appendChild(m);}
+  // 좁은 화면에서 블로그 이름이 검색·메뉴 버튼과 겹치지 않게(모든 글)
+  var hs=document.createElement('style');hs.textContent='@media (max-width:860px){#header h1{font-size:18px!important;max-width:calc(100% - 100px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}';document.head.appendChild(hs);
   var B=window.GP_BASE||'https://vlohengrin.github.io/webgames/';
   var DATA=window.GP_DATA||'https://raw.githubusercontent.com/vlohengrin/webgames/main/games.json';
   var id=document.body.id, path=location.pathname;
@@ -83,6 +85,17 @@
     col.insertBefore(rail,after.nextSibling);
   }
 
+  // 목록 화면: 썸네일이 비어 있는 게임 글에 게임 표지를 넣는다.
+  function drawThumbs(all){
+    document.querySelectorAll('.post-item').forEach(function(it){
+      var a=it.querySelector('a[href]'), th=it.querySelector('.thum'), t=it.querySelector('.title');
+      if(!a||!th||!t||th.querySelector('img'))return;
+      var m=/\[웹게임\] (.+?) - /.exec(t.textContent);
+      var g=all.filter(function(x){return (x.post&&x.post.slice(-a.getAttribute('href').length)===a.getAttribute('href'))||(m&&x.name===m[1].trim())})[0];
+      if(g)th.innerHTML='<img src="'+esc(g.cover)+'" alt="" loading="lazy">';
+    });
+  }
+
   if(frame){
     var st=frame.parentElement, col=st.parentElement;
     document.body.classList.add('gp-is-game');
@@ -91,9 +104,9 @@
     var h=document.querySelector('.post-cover h1');
     if(h){var t=document.createElement('h1');t.className='gp-title';t.textContent=h.textContent.replace(/^\[웹게임\]\s*/,'').replace(/\s*\(바로 플레이.*\)$/,'');col.insertBefore(t,col.firstChild)}
   }
-  if(home||frame){
+  if(home||frame||lists){
     fetch(DATA+(DATA.indexOf('data:')===0?'':'?v='+Math.floor(Date.now()/600000))).then(function(r){return r.json()}).then(function(all){
-      var draw=home?drawHome:drawGame; draw(all);
+      var draw=home?drawHome:frame?drawGame:drawThumbs; draw(all);
       if(home)fresh(all).then(function(n){if(n)drawHome(all)});
     }).catch(function(){});
   }

@@ -54,8 +54,8 @@ body.gp-is-home #content>*:not(#gp-home),body.gp-is-home #aside{display:none!imp
 .gp-more{background:none;border:0;color:#c6ff5a;font-size:13px;font-weight:700;cursor:pointer}
 .gp-mosaic{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));grid-auto-flow:dense;gap:14px}
 .gp-mosaic .gp-big{grid-column:span 2;grid-row:span 2}
-.gp-mosaic .gp-big{align-self:stretch;display:flex;flex-direction:column;justify-content:center}
-.gp-mosaic .gp-big .gp-cap{font-size:19px}
+.gp-mosaic .gp-big{align-self:stretch;display:flex;flex-direction:column;justify-content:flex-start}
+.gp-mosaic .gp-big .gp-cap{font-size:19px;flex:1;display:flex;flex-direction:column;justify-content:center}
 .gp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
 .gp-empty{color:#8a8fa3;padding:30px 0}
 
@@ -100,3 +100,10 @@ body.gp-dark .comments textarea,body.gp-dark .comments input{background:var(--ca
  .gp-cap{font-size:12.5px}.gp-cap small{display:none}
  body.gp-is-game .gp-col>.gp-stage{max-width:100%!important;max-height:82vh!important}
 }
+
+/* 목록 화면 썸네일 */
+body.gp-dark .post-item .thum{display:block;height:auto!important;aspect-ratio:1024/500;padding:0!important;position:relative!important;background:var(--card)!important;border-radius:12px;overflow:hidden}
+body.gp-dark .post-item .thum::before,body.gp-dark .post-item .thum::after{display:none!important}
+body.gp-dark .post-item .thum img{position:absolute!important;top:0!important;left:0!important;transform:none!important;margin:0!important;max-width:none!important;width:100%!important;height:100%!important;object-fit:cover;display:block}
+body.gp-is-game .gp-title{word-break:keep-all}
+@media (max-width:860px){body.gp-is-game .gp-col>.gp-title{font-size:18px}}
